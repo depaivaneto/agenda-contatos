@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #1f5fae;
+    color: #fff;
+    padding: 16px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-style: italic;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header li {
+    margin-left: 24px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* SOBRE A LOJA */
+
+.sobre {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 32px;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.sobre img {
+    width: 100%;
+}
+
+h2 {
+    color: #1f5fae;
+    font-style: italic;
+    border-bottom: 2px solid #1f5fae;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+}
+
+.sobre p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+
+/* PRODUTOS */
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.produto img {
+    width: 100%;
+}
+
+.produto h3 {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.produto p {
+    font-size: 14px;
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+.produto button {
+    width: 100%;
+    border: none;
+    padding: 10px;
+    background-color: #1f5fae;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.produto button:hover {
+    background-color: #174a87;
+}
+
+
+/* TABLET */
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 640px) {
+
+    body {
+        min-width: 1000px;
+    }
+
+    main.container {
+        display: grid;
+        grid-template-columns: 35% 65%;
+        gap: 20px;
+        padding: 40px 35px;
+    }
+
+    .sobre {
+        display: block;
+        margin: 0;
+    }
+
+    .sobre img {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .lista-produtos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+}

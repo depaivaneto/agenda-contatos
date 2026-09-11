@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "modulo_10_estrutura_inicial",
+			"path": "."
+		},
+		{
+			"name": "FrontEnd M10 - imagens-icones (1)",
+			"path": "../../../Downloads/FrontEnd M10 - imagens-icones (1)"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "modulo_10_estrutura_inicial"
+	}
+}
